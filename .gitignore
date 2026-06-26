@@ -1,0 +1,16 @@
+# Environment
+.env
+.env.local
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+frontend/.next/
+
+# TypeScript
+backend/dist/
+
+# Logs
+*.log
